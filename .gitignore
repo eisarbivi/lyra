@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+credentials*.json
+secrets*.json
+
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# macOS & editor artifacts
+.DS_Store
+*.log
+*.swp

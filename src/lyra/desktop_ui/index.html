@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="lyra-token" content="__LYRA_TOKEN__" />
+    <title>Lyra</title>
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body data-state="idle" data-mode="expanded" data-dock-side="right">
+    <div class="window-actions">
+      <button
+        id="btn-dock"
+        class="corner-btn"
+        type="button"
+        title="Minimize to floating orb"
+        aria-label="Minimize to orb"
+      >
+        –
+      </button>
+      <button
+        id="btn-close"
+        class="corner-btn"
+        type="button"
+        title="Quit Lyra"
+        aria-label="Close Lyra"
+      >
+        ×
+      </button>
+    </div>
+
+    <aside class="bubble-panel" id="bubble-panel" hidden>
+      <div class="bubble-head">
+        <span id="bubble-context" class="bubble-context">Lyra</span>
+        <div class="bubble-tools">
+          <button
+            id="btn-bubble-expand"
+            class="bubble-icon-btn"
+            type="button"
+            title="Expand Lyra"
+            aria-label="Expand Lyra"
+          >
+            ⤢
+          </button>
+          <button
+            id="btn-bubble-close"
+            class="bubble-icon-btn"
+            type="button"
+            title="Hide bubble"
+            aria-label="Hide bubble"
+          >
+            ×
+          </button>
+        </div>
+      </div>
+
+      <div class="bubble-body" id="bubble-body"></div>
+
+      <form class="bubble-form" id="bubble-form" autocomplete="off">
+        <button
+          id="btn-bubble-mic"
+          class="bubble-mic-btn"
+          type="button"
+          title="Voice reply"
+          aria-label="Toggle live voice"
+        >
+          ●
+        </button>
+        <input
+          id="bubble-input"
+          type="text"
+          placeholder="Ask Lyra..."
+          aria-label="Reply in companion bubble"
+        />
+      </form>
+    </aside>
+
+    <main class="holo-shell" id="holo-shell">
+      <section class="orb-stage hero" id="orb-stage">
+        <div
+          id="orb-trigger"
+          class="orb-trigger"
+          role="button"
+          tabindex="0"
+          aria-label="Activate or toggle live voice"
+        >
+          <canvas id="orb-canvas"></canvas>
+        </div>
+        <p id="orb-caption" class="orb-caption" hidden></p>
+        <p id="orb-subline" class="orb-subline" hidden></p>
+      </section>
+
+      <section class="feed-wrap" id="feed-wrap" aria-live="polite" hidden>
+        <div class="feed" id="feed"></div>
+      </section>
+
+      <form class="holo-input-wrap" id="chat-form" autocomplete="off">
+        <textarea
+          id="prompt-input"
+          rows="1"
+          placeholder="Speak or type..."
+          aria-label="Message Lyra"
+        ></textarea>
+      </form>
+    </main>
+
+    <script src="/assets/app.js"></script>
+  </body>
+</html>
